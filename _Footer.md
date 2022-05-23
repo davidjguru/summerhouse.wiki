@@ -1,1 +1,1 @@
-Mail: davidjguru@gmail.com || Twitter: https://twitter.com/davidjguru || Linkedin: https://www.linkedin.com/in/davidjguru
+Mail: davidjguru@gmail.com || [Twitter](https://twitter.com/davidjguru) || [Linkedin](https://www.linkedin.com/in/davidjguru/)
