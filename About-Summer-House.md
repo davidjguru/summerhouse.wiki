@@ -2,9 +2,10 @@
 | :-------------------------------------------------------------------------------------------------------------------: |
 |              *Picture from Unsplash, user [Tierra Mallorca, @tierramallorca](https://unsplash.com/@tierramallorca)*  
 
-### About SummerHouse
+### What is SummerHouse
 SummerHouse is a sandbox for Drupal Decoupled projects. This project / platform / repository was created to facilitate on-boarding processes in headless projects of complex architectures, as a starting material to test all the most important aspects of this type of installations. But remember: **It should only be used for training purposes in local development environments**.  
 
+### Training Purposes
 Through the installation and management of Summer House, you will be able to play and practice with a series of topics related to web development in general and Drupal in particular, performing tasks related to different parts of "Full Stack" development:  
 
 1. Scripting: **Bash**, **commands** and **file management** are essential for SysAdmins / DevOps roles.  
