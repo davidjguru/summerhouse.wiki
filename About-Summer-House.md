@@ -16,5 +16,31 @@ Through the installation and management of Summer House, you will be able to pla
 6. Code Styling: **PHPCS**, **GrumPHP**, **Eslint**, the fundamental way of review your own code.   
 7. Testing: **PHPUnit**, **Jest**, **Vitest**, learn how to develop code using Testing.  
  
+### Tooling
+*1. Control Version**  
 
-One more time: **Please avoid deploying this project in production environments** or with output to the Internet.  
+1. Git
+2. Github
+3. Gitflow 
+
+**2. Containerization (Software virtualization)**  
+
+1. Docker
+2. Docker Compose
+3. DDEV
+   
+**3. Web technologies**  
+
+1. Drupal // Symfony // PHP
+2. ReactJS
+3. Vue
+   
+**4. Code Styling**  
+1. PHPCS // PHPBF
+2. GrumPHP
+3. Eslint
+
+**5. API Connections**
+1. REST
+2. GraphQL
+3. JSON:API
