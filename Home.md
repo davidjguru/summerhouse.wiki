@@ -5,10 +5,10 @@ Here you will find information about the project, with more extensive and descri
 ## Background
 It all started with a pretty complicated project for which I was working, without specific training or an on-boarding process oriented to its architecture, I had to learn on my own, step by step while trying to close incidents, bugs, issues and tickets. The process was quite hard, confusing and frustrating.The project was delivered fast and finished early, the client didn't seem very happy. Finally the feedback about me and my performance was brutal, devastating. 
 
-I promised myself that I would try to prevent someone else from having such a process.. And I came up with the idea of building a sandbox for decoupled architectures taking advantage of existing tooling. That was the germ of my idea for Summer House. 
+I promised myself that I would try to prevent someone else from having such a process.. And I came up with the idea of building a sandbox for decoupled architectures taking advantage of existing tooling. That was the germ of my idea for SummerHouse. 
 
-## Why Summer House?
-The truth is that it's called Summer House because of the actions I use to deploy Drupal projects on the fly. [I have built some bash functions based on DDEV to launch Drupal fast from my operating system](https://github.com/davidjguru/scripting_for_bash/blob/main/.bash_functions), something like: 
+## Why SummerHouse?
+The truth is that it's called SummerHouse because of the actions I use to deploy Drupal projects on the fly. [I have built some bash functions based on DDEV to launch Drupal fast from my operating system](https://github.com/davidjguru/scripting_for_bash/blob/main/.bash_functions), something like: 
 
 ```bash
 d9ddev () {
@@ -31,12 +31,13 @@ d9ddev () {
 }
 ```
 
-So when I started working with the idea of making a sandbox for decoupled Drupal, I launched this bash function and the Ubuntu word dictionary, from the line ``check=$(shuf -n1  /usr/share/dict/words)`` , threw this at me: **Summer House**.  
+So when I started working with the idea of making a sandbox for decoupled Drupal, I launched this bash function and the Ubuntu word dictionary, from the line ``check=$(shuf -n1  /usr/share/dict/words)`` , threw this at me: **SummerHouse**.  
 
 It was perfect for me. 
 
 ## Sections
 
-* [What is Summer House](https://github.com/davidjguru/summerhouse/wiki/About-Summer-House)
-* [How to install Summer House](https://github.com/davidjguru/summerhouse/wiki/How-to-install-Summer-House)
+* [What is SummerHouse](https://github.com/davidjguru/summerhouse/wiki/About-Summer-House)
+* [How to install SummerHouse](https://github.com/davidjguru/summerhouse/wiki/How-to-install-Summer-House)
+* [Know your SummerHouse installation](https://github.com/davidjguru/summerhouse/wiki/Know-your-SummerHouse-Installation)  
 * [Read More](https://github.com/davidjguru/summerhouse/wiki/Read-More) 
