@@ -17,3 +17,9 @@
 * [Docker, Docker-Compose and DDEV - Cheatsheet.](https://www.therussianlullaby.com/blog/docker-docker-compose-and-ddev-cheatsheet/)  
 * [Creating development environments for Drupal with DDEV](https://www.therussianlullaby.com/blog/creating-development-environments-for-drupal-with-ddev/)  
 * [How To Develop a Drupal 9 Website on Your Local Machine Using Docker and DDEV](https://www.digitalocean.com/community/tutorials/how-to-develop-a-drupal-9-website-on-your-local-machine-using-docker-and-ddev)  
+
+### About GraphQL
+* [Five basic things I’ve learned using GraphQL in Drupal](https://www.therussianlullaby.com/blog/five-basic-things-ive-learned-using-graphql-in-drupal/)
+
+### About ReactJS
+* [Learning React (I): Three HelloWorld examples](https://dev.to/davidjguru/learning-react-i-three-helloworld-examples-276)
