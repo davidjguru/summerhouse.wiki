@@ -31,9 +31,7 @@ d9ddev () {
 }
 ```
 
-So when I started working with the idea of making a sandbox for decoupled Drupal, I launched this bash function and the Ubuntu word dictionary, from the line ``check=$(shuf -n1  /usr/share/dict/words)`` , threw this at me: **Summer House**.  
-
-It was perfect for me. 
+So when I started working with the idea of making a sandbox for decoupled Drupal, I launched this bash function and the Ubuntu word dictionary, from the line ``check=$(shuf -n1  /usr/share/dict/words)`` , threw this at me: **Summer House**.  I think it was the first time I was getting a naming from the dictionary that made sense. It was perfect for me. 
 
 ## Sections
 
