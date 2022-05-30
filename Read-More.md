@@ -1,3 +1,5 @@
+Here you can get a curated list of interesting content related with all the sections of the Stack in Summer House.
+
 ### About SummerHouse  
 
 * [Issues.](https://github.com/davidjguru/summerhouse/issues)  
