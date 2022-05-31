@@ -28,3 +28,5 @@ Here you can get a curated list of interesting content related with all the sect
 
 ### About some common errors, issues and problems
 * [About the classical CORS error](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9#ddda)  
+* [CORS Enabled](https://www.w3.org/wiki/CORS_Enabled)
+* [Developer Mozilla: CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
