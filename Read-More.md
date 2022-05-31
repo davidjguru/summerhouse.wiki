@@ -25,3 +25,6 @@ Here you can get a curated list of interesting content related with all the sect
 
 ### About ReactJS
 * [Learning React (I): Three HelloWorld examples](https://dev.to/davidjguru/learning-react-i-three-helloworld-examples-276)
+
+### About some common errors, issues and problems
+* [About the classical CORS error](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9#ddda)  
