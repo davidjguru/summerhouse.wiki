@@ -30,17 +30,35 @@ And the project will be loaded, configured, enabled and deployed in your local e
 
 ### Addresses
 Summer House will deploy a series of containers in an internal network connected by DDEV, with internal or external addresses (or both), depending on the service they offer to the project.  
-- Drupal backend: https://summerhouse.ddev.site (external) // ddev-summerhouse-web:443 (internal)
+- **Drupal backend**
+ ```
+  http://backend.summerhouse.ddev.site
+  https://backend.summerhouse.ddev.site
+  http://summerhouse.ddev.site
+  https://summerhouse.ddev.site
+  http://summerhouse.ddev.site:80
+  ddev-summerhouse-web:443 (internal)
+```
+
+- **React Frontend**
+```
+http://react.summerhouse.ddev.site
+https://react.summerhouse.ddev.site
+http://summerhouse.ddev.site:3000
+https://summerhouse.ddev.site:3001 
+ddev-summerhouse-frontend_react:3000 (internal)
+```
 - Database: ddev-summerhouse-db:3306 (internal)
 - PHPMyAdmin: https://summerhouse.ddev.site:8037 (external) // ddev-summerhouse-dba:80 (internal)
 - Portainer: https://summerhouse.ddev.site:8001 (external) // ddev-summerhouse-portainer:9000 (internal)
 - Mailhog: https://summerhouse.ddev.site:8026  (external)
 
-### Resources 
-- Container web 1 - Drupal backend for editorial task.
-- Container Database - Drupal database.
+### Resources // Services
+- web - Drupal backend for editorial task.
+- frontend_react - ReactJS-based frontend.
+- db - Drupal database.
 - PHPMyAdmin - Graphic Interface for the Drupal database.
-- Portainer - Graphic Interface for managing Containers in a visual way.
+- portainer - Graphic Interface for managing Containers in a visual way.
 - Mailhog - Email manager for testing. 
 
 ### Useful Links 
