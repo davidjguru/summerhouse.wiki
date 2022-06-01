@@ -9,6 +9,15 @@ Just by running: `$ docker exec -it ddev-summerhouse-frontend_react /bin/sh`
 
 ### How to enable testing with PHPUnit in the Drupal backend. 
 
+### How to check API connections 
+
+You can check API connections using [Postman, the API platform for building and using APIs](https://www.postman.com/). Install in your system doing: `$ sudo snap install postman` and create a new user account. You can test GraphQL connections from Postman just like a simple POST request, using the body field and selecting GraphQL option. Then paste your GraphQL query as body content and launch the request: 
+
+![davidjguru_summerhouse_postman_for_graphql](https://user-images.githubusercontent.com/21089086/171396489-866a83e2-d23a-46c2-8610-696bee81a783.png)
+
+You will get the response! 
+
+
 ### How to work with GraphQL // Apollo client
 
 * [Apollo Client Developer Tools for Firefox](https://addons.mozilla.org/en-US/firefox/addon/apollo-developer-tools/)
