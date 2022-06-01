@@ -28,6 +28,12 @@ You can check API connections using [Postman, the API platform for building and 
 
 You will get the response! 
 
+You can review the Summer House - Postman Team / Workspace / Collections and get all the available examples for your testing: 
+
+* [Summer House Team in Postman](https://www.postman.com/summerhouse)
+* [Summer House Workspace overview](https://www.postman.com/summerhouse/workspace/summerhouse/overview)
+* [Summer House Requests Collection](https://www.postman.com/summerhouse/workspace/summerhouse/documentation/6480499-c5b8c6de-ca3c-400c-8d91-de38f2f4f213)
+
 
 ### How to work with GraphQL // Apollo client
 
