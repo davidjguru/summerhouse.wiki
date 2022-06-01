@@ -4,7 +4,7 @@ Here you can find some How-to's.
 **Index of How-to Guides**  
 * [How to connect to containers](#how-to-connect-to-containers)
 * [How to enable testing with PHPUnit in the Drupal backend](#how-to-enable-testing-with-phpunit-in-the-drupal-backend)
-* [How to check API connections using Postman](#how-to-check-api-connections)
+* [How to check API connections using Postman](#how-to-check-api-connections-using-postman)
 * [How to work with GraphQL Apollo Client](#how-to-work-with-graphql--apollo-client)
 ----------------------------------------
 
