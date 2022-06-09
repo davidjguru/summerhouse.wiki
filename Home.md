@@ -1,6 +1,6 @@
 # Welcome to the Summer House wiki!
 
-Here you will find information about the project, with more extensive and descriptive information than [the README file](https://github.com/davidjguru/summerhouse/blob/main/README.md) of the project itself. 
+Welcome to Summer House, a fully-dockerized environment for onboarding processes based in Decoupled / Headless Drupal. Here you will find information about the project, with more extensive and descriptive information than [the README file](https://github.com/davidjguru/summerhouse/blob/main/README.md) of the project itself. 
 
 ## Background
 It all started with a pretty complicated project for which I was working, without specific training or an on-boarding process oriented to its architecture, I had to learn on my own, step by step while trying to close incidents, bugs, issues and tickets. The process was quite hard, confusing and frustrating.The project was delivered fast and finished early, the client didn't seem very happy. Finally the feedback about me and my performance was brutal, devastating. 
