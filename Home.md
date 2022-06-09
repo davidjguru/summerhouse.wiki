@@ -1,11 +1,11 @@
 # Welcome to the Summer House wiki!
 
-Welcome to Summer House, a fully-dockerized environment for onboarding processes based in Decoupled / Headless Drupal. Here you will find information about the project, with more extensive and descriptive information than [the README file](https://github.com/davidjguru/summerhouse/blob/main/README.md) of the project itself. 
+**Welcome to Summer House, a fully-dockerized environment for onboarding processes based in Decoupled / Headless Drupal**. Here you will find information about the project, with more extensive and descriptive information than [the README file](https://github.com/davidjguru/summerhouse/blob/main/README.md) of the project itself. 
 
 ## Background
 It all started with a pretty complicated project for which I was working, without specific training or an on-boarding process oriented to its architecture, I had to learn on my own, step by step while trying to close incidents, bugs, issues and tickets. The process was quite hard, confusing and frustrating.The project was delivered fast and finished early, the client didn't seem very happy. Finally the feedback about me and my performance was brutal, devastating. 
 
-I promised myself that I would try to prevent someone else from having such a process.. And I came up with the idea of building a sandbox for decoupled architectures taking advantage of existing tooling. That was the germ of my idea for Summer House. 
+I promised myself that I would try to prevent someone else from having such a process... **And I came up with the idea of building a sandbox for decoupled architectures taking advantage of existing tooling**. That was the germ of my idea for Summer House. 
 
 ## Why Summer House?
 The truth is that it's called Summer House because of the actions I use to deploy Drupal projects on the fly. [I have built some bash functions based on DDEV to launch Drupal fast from my operating system](https://github.com/davidjguru/scripting_for_bash/blob/main/.bash_functions), something like: 
