@@ -84,6 +84,7 @@ https://summerhouse.ddev.site:8026
 - web - Drupal backend for editorial task.
 - frontend_react - ReactJS-based frontend.
 - db - Drupal database.
+- mkdocs - Static Site for internal documentation.
 - PHPMyAdmin - Graphic Interface for the Drupal database.
 - portainer - Graphic Interface for managing Containers in a visual way.
 - Mailhog - Email manager for testing. 
