@@ -48,10 +48,37 @@ http://summerhouse.ddev.site:3000
 https://summerhouse.ddev.site:3001 
 ddev-summerhouse-frontend_react:3000 (internal)
 ```
-- Database: ddev-summerhouse-db:3306 (internal)
-- PHPMyAdmin: https://summerhouse.ddev.site:8037 (external) // ddev-summerhouse-dba:80 (internal)
-- Portainer: https://summerhouse.ddev.site:8001 (external) // ddev-summerhouse-portainer:9000 (internal)
-- Mailhog: https://summerhouse.ddev.site:8026  (external)
+- **Database**
+```
+ddev-summerhouse-db:3306 (internal)
+```
+
+- **MkDocs**
+```
+http://summerhouse.ddev.site:8091
+https://summerhouse.ddev.site:8443
+ddev-summerhouse-mkdocs:8000 (internal)
+``` 
+
+- **PHPMyAdmin** 
+```
+http://summerhouse.ddev.site:8036
+https://summerhouse.ddev.site:8037
+ddev-summerhouse-dba:80 (internal)
+```
+
+- **Portainer:** 
+```
+http://summerhouse.ddev.site:9001
+https://summerhouse.ddev.site:8001
+ddev-summerhouse-portainer:9000 (internal)
+```
+
+- **Mailhog** 
+```
+http://summerhouse.ddev.site:8025
+https://summerhouse.ddev.site:8026
+```
 
 ### Resources // Services
 - web - Drupal backend for editorial task.
