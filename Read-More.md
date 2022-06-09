@@ -26,6 +26,11 @@ Here you can get a curated list of interesting content related with all the sect
 ### About ReactJS
 * [Learning React (I): Three HelloWorld examples](https://dev.to/davidjguru/learning-react-i-three-helloworld-examples-276)
 
+### About Arquitecture Decision Records, ADR
+* [RedHat: Why you should be using architecture decision records to document your project](https://www.redhat.com/architect/architecture-decision-records)
+* [AWS: ADR process](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html)
+* [Spotify: When Should I Write an Architecture Decision Record ](https://engineering.atspotify.com/2020/04/when-should-i-write-an-architecture-decision-record/) 
+
 ### About some common errors, issues and problems
 * [About the classical CORS error](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9#ddda)  
 * [CORS Enabled](https://www.w3.org/wiki/CORS_Enabled)
