@@ -11,6 +11,17 @@ Here you can find some How-to's.
 
 ### How to connect to containers 
 
+Firstly, we have a graphic interface for users, if you prefer a "visual" way to admin connections to the containers. You can use Portainer, fully deployed in Summer House. Enter the website in: 
+```
+http://summerhouse.ddev.site:9001
+https://summerhouse.ddev.site:8001
+```
+And try to connect to containers: 
+
+![Selection_452](https://user-images.githubusercontent.com/21089086/172919820-cf721edb-5d12-4cf7-90b3-b4742de60dee.png)
+
+
+
 #### React Frontend 
 
 Just by running: `$ docker exec -it ddev-summerhouse-frontend_react /bin/sh`
