@@ -1,11 +1,11 @@
 Here you can find some How-to's. 
 
 ----------------------------------------
-**Index of How-to Guides**  
-* [How to connect to containers](#how-to-connect-to-containers)
-* [How to enable testing with PHPUnit in the Drupal backend](#how-to-enable-testing-with-phpunit-in-the-drupal-backend)
-* [How to check API connections using Postman](#how-to-check-api-connections-using-postman)
-* [How to work with GraphQL Apollo Client](#how-to-work-with-graphql--apollo-client)
+**Index of How-to Guides**    
+* [How to connect to containers](#how-to-connect-to-containers)  
+* [How to enable testing with PHPUnit in the Drupal backend](#how-to-enable-testing-with-phpunit-in-the-drupal-backend)  
+* [How to check API connections using Postman](#how-to-check-api-connections-using-postman)  
+* [How to work with GraphQL Apollo Client](#how-to-work-with-graphql--apollo-client)  
 ----------------------------------------
 
 
@@ -20,7 +20,12 @@ And try to connect to containers:
 
 ![Selection_452](https://user-images.githubusercontent.com/21089086/172919820-cf721edb-5d12-4cf7-90b3-b4742de60dee.png)
 
+### How to work with containers 
 
+Installing new dependencies in frontend container: 
+```
+$ ddev exec -s frontend_react npm install @material-ui/icons
+```
 
 #### React Frontend 
 
