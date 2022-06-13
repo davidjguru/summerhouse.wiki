@@ -1,3 +1,5 @@
+![SummerHouse logo](https://github.com/davidjguru/summerhouse/blob/main/images/assets/summerhouse_logo.png)
+
 # Welcome to the Summer House wiki!
 
 **Welcome to Summer House, a fully-dockerized environment for onboarding processes based in Decoupled / Headless Drupal**. Here you will find information about the project, with more extensive and descriptive information than [the README file](https://github.com/davidjguru/summerhouse/blob/main/README.md) of the project itself. 
