@@ -22,9 +22,15 @@ And try to connect to containers:
 
 ### How to work with containers 
 
-Installing new dependencies in frontend container: 
+Getting info and installing new dependencies in frontend container from Host: 
 ```
+$ ddev exec -s frontend_react yarn version
+yarn version v1.22.18
+info Current version: 0.1.0
+Done in 4.54s.
+
 $ ddev exec -s frontend_react npm install @material-ui/icons
+$ ddev exec -s frontend_react yarn add @mui/material @mui/icons-material @material-ui/core
 ```
 
 #### React Frontend 
