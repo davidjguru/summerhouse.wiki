@@ -40,6 +40,13 @@ d9ddev () {
 
 So when I started working with the idea of making a sandbox for decoupled Drupal, I launched this bash function and the Ubuntu word dictionary, from the line ``check=$(shuf -n1  /usr/share/dict/words)`` , threw this at me: **Summer House**.  I think it was the first time I was getting a naming from the dictionary that made sense. It was perfect for me. 
 
+## Acknowledgments and Thanks
+
+* Thanks to [Digitalist Sweden](https://www.digitalist.se/english) for the opportunity to improve the onboarding processes.  
+* Thanks to [Helena Nordenfelt](https://www.linkedin.com/in/helena-nordenfelt-4472184/) for giving me the chance to focus on this idea.  
+* Thanks to [Randy Fay](https://www.linkedin.com/in/randyfay/) for the amazing work with [DDEV](https://ddev.readthedocs.io/en/stable/) and [its community](https://github.com/drud/ddev-contrib).   
+* Thanks to [Pedro Cambra](https://www.linkedin.com/in/pcambra/) from [Cambrico](https://www.drupal.org/cambrico), for being a true mentor.  
+
 ## Sections
 
 * [What is Summer House](https://github.com/davidjguru/summerhouse/wiki/About-Summer-House)
