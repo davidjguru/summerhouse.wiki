@@ -31,6 +31,8 @@ Done in 4.54s.
 
 $ ddev exec -s frontend_react npm install @material-ui/icons
 $ ddev exec -s frontend_react yarn add @mui/material @mui/icons-material @material-ui/core
+
+$ ddev exec -s frontend_react yarn remove react-native
 ```
 
 #### React Frontend 
