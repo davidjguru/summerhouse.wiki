@@ -3,6 +3,7 @@ Here you can find some How-to's.
 ----------------------------------------
 **Index of How-to Guides**    
 * [How to connect to containers](#how-to-connect-to-containers)  
+* [How to work with containers](#how-to-work-with-containers)  
 * [How to enable testing with PHPUnit in the Drupal backend](#how-to-enable-testing-with-phpunit-in-the-drupal-backend)  
 * [How to check API connections using Postman](#how-to-check-api-connections-using-postman)  
 * [How to work with GraphQL Apollo Client](#how-to-work-with-graphql--apollo-client)  
@@ -11,7 +12,7 @@ Here you can find some How-to's.
 
 ### How to connect to containers 
 
-Firstly, we have a graphic interface for users, if you prefer a "visual" way to admin connections to the containers. You can use Portainer, fully deployed in Summer House. Enter the website in: 
+**Firstly, we have a graphic interface for users**, if you prefer a "visual" way to admin connections to the containers. You can use Portainer, fully deployed in Summer House. Enter the website in: 
 ```
 http://summerhouse.ddev.site:9001
 https://summerhouse.ddev.site:8001
@@ -20,9 +21,10 @@ And try to connect to containers:
 
 ![Selection_452](https://user-images.githubusercontent.com/21089086/172919820-cf721edb-5d12-4cf7-90b3-b4742de60dee.png)
 
-Then you can connect to containerse using the console way too: 
+**Then you can connect to containerse using the console** way too: 
 
-* Connecting to the `frontend_react` container: The frontend_react container is based in Alpine Linux so is using `/bin/sh` instead of `bin/bash`: 
+* Connecting to the `frontend_react` container by prompt: The `frontend_react` container is based in Alpine Linux so is using `/bin/sh` instead of `bin/bash`: 
+
 ```
 $ docker exec -it frontend_react /bin/sh
 ```
@@ -40,6 +42,7 @@ $ ddev exec -s frontend_react yarn version
 ```
 
 * Installing / Uninstalling dependencies in `frontend_react` container, from Host:  
+```
 $ ddev exec -s frontend_react npm install @material-ui/icons
 $ ddev exec -s frontend_react yarn add @mui/material @mui/icons-material @material-ui/core
 
