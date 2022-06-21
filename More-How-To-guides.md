@@ -26,6 +26,7 @@ And try to connect to containers:
 * Connecting to the `frontend_react` container by prompt: The `frontend_react` container is based in Alpine Linux so is using `/bin/sh` instead of `bin/bash`: 
 
 ```
+$ ddev ssh -s frontend_react 
 $ docker exec -it frontend_react /bin/sh
 ```
 
