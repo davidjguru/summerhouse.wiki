@@ -20,24 +20,33 @@ And try to connect to containers:
 
 ![Selection_452](https://user-images.githubusercontent.com/21089086/172919820-cf721edb-5d12-4cf7-90b3-b4742de60dee.png)
 
+Then you can connect to containerse using the console way too: 
+
+* Connecting to the `frontend_react` container: The frontend_react container is based in Alpine Linux so is using `/bin/sh` instead of `bin/bash`: 
+```
+$ docker exec -it frontend_react /bin/sh
+```
+
 ### How to work with containers 
 
-Getting info and installing new dependencies in frontend container from Host: 
+As Summer House is based on DDEV, you can use the DDEV command - subcommand forms for interacting with containers. For instance: 
+
+* Getting info and installing new dependencies in `frontend_react` container from Host: 
 ```
 $ ddev exec -s frontend_react yarn version
-yarn version v1.22.18
-info Current version: 0.1.0
-Done in 4.54s.
+    yarn version v1.22.18
+    info Current version: 0.1.0
+    Done in 4.54s.
+```
 
+* Installing / Uninstalling dependencies in `frontend_react` container, from Host:  
 $ ddev exec -s frontend_react npm install @material-ui/icons
 $ ddev exec -s frontend_react yarn add @mui/material @mui/icons-material @material-ui/core
 
 $ ddev exec -s frontend_react yarn remove react-native
 ```
 
-#### React Frontend 
 
-Just by running: `$ docker exec -it ddev-summerhouse-frontend_react /bin/sh`
 
 
 ### How to enable testing with PHPUnit in the Drupal backend 
