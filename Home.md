@@ -52,5 +52,6 @@ So when I started working with the idea of making a sandbox for decoupled Drupal
 * [What is Summer House](https://github.com/davidjguru/summerhouse/wiki/About-Summer-House)
 * [How to install SummerHouse](https://github.com/davidjguru/summerhouse/wiki/How-to-install-Summer-House)
 * [Know your Summer House installation](https://github.com/davidjguru/summerhouse/wiki/Know-your-Summer-House-Installation)  
+* [Learning by doing](https://github.com/davidjguru/summerhouse/wiki/Learning-by-doing)  
 * [More How-to guides](https://github.com/davidjguru/summerhouse/wiki/More-How-To-guides)
 * [Read More](https://github.com/davidjguru/summerhouse/wiki/Read-More) 
