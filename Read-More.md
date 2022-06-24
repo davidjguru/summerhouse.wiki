@@ -21,7 +21,7 @@ Here you can get a curated list of interesting content related with all the sect
 
 ### About Docker and Docker Compose
 * [Sysdig: Top 20 Dockerfile best practices](https://sysdig.com/blog/dockerfile-best-practices/)  
-* [How to Use Docker Restart Policies to Keep Containers Running](https://www.howtogeek.com/devops/how-to-use-docker-restart-policies-to-keep-containers-running/)](https://www.howtogeek.com/devops/how-to-use-docker-restart-policies-to-keep-containers-running/)
+* [How to Use Docker Restart Policies to Keep Containers Running](https://www.howtogeek.com/devops/how-to-use-docker-restart-policies-to-keep-containers-running/)
 * [Docker, Docker-Compose and DDEV - Cheatsheet.](https://www.therussianlullaby.com/blog/docker-docker-compose-and-ddev-cheatsheet/)  
 
 
