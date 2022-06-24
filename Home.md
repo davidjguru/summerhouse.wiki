@@ -55,3 +55,4 @@ So when I started working with the idea of making a sandbox for decoupled Drupal
 * [Learning by doing](https://github.com/davidjguru/summerhouse/wiki/Learning-by-doing)  
 * [More How-to guides](https://github.com/davidjguru/summerhouse/wiki/More-How-To-guides)
 * [Read More](https://github.com/davidjguru/summerhouse/wiki/Read-More) 
+* [Troubleshooting](Troubleshooting)
