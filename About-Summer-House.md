@@ -44,3 +44,11 @@ Through the installation and management of Summer House, you will be able to pla
 1. REST
 2. GraphQL
 3. JSON:API
+
+### Other projects with similar natura  
+
+Summer House may not be exactly what you're looking for, but it comes close. If you want to check out other projects that might be closer to your needs, you can try the cases in the following list:  
+
+* [Decoupled Drupal 8 with GatsbyJS Frontend built over Docksal](https://github.com/docksal/boilerplate-drupal-gatsby)  
+* [Metadrop's Drupal Boilerplate built over Docker4Drupal](https://github.com/Metadrop/drupal-boilerplate)  
+* [Systemseed's Drupal ReactJS Boilerplate, built over Docker4Drupal](https://github.com/systemseed/drupal_reactjs_boilerplate)  
