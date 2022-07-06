@@ -55,6 +55,14 @@ $ ddev exec -s frontend_react yarn remove react-native
 
 ### How to enable testing with PHPUnit in the Drupal backend 
 
+### How to run Code Sniffing in the Drupal backend
+
+You can run specifically codestyling checks from the host, using `ddev` subcommands: 
+
+```
+summerhouse$ ddev exec phpcs /var/www/html/backend_drupal/modules/contrib/admin_toolbar/
+```
+
 ### How to check API connections using Postman
 
 You can check API connections using [Postman, the API platform for building and using APIs](https://www.postman.com/). Install in your system doing: `$ sudo snap install postman` and create a new user account. You can test GraphQL connections from Postman just like a simple POST request, using the body field and selecting GraphQL option. Then paste your GraphQL query as body content and launch the request: 
