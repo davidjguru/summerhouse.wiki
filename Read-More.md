@@ -28,6 +28,12 @@ Here you can get a curated list of interesting content related with all the sect
 ### About GraphQL
 * [Five basic things I’ve learned using GraphQL in Drupal](https://www.therussianlullaby.com/blog/five-basic-things-ive-learned-using-graphql-in-drupal/)
 
+### About PHP & Code styling
+* [Usage of PHPCS on Github via Pull Request for Drupal Applications](https://peoplesblog.co.in/articles/usage-of-phpcs-on-github-via-pull-request-for-drupal-applications.html)  
+* [Usage of PHPStan on Github via Pull Request for Drupal Applications](https://peoplesblog.co.in/articles/usage-of-phpstan-on-github-via-pull-request-for-drupal-applications.html) 
+* [Drupal Coding Standards validation with PHP Code Sniffer and Github Actions](https://jet.dev/blog/coding-standards-phpcs-drupal-github-actions/)  
+* [How I take care of code quality with GrumPHP](https://dev.to/adrmrn/how-i-take-care-of-code-quality-with-grumphp-4do5)  
+
 ### About ReactJS
 * [Learning React (I): Three HelloWorld examples](https://dev.to/davidjguru/learning-react-i-three-helloworld-examples-276)
 * [Zartis: Angular vs React vs Vue](https://www.zartis.com/angular-vs-react-vs-vuejs/)  
