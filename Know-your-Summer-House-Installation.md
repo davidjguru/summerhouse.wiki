@@ -22,7 +22,7 @@ summerhouse$ ddev describe
 
 ## Summer House by Pieces
 
-### Tooling for PHP code review: Quality, Style, Standards, Copy&Paste...
+### Tooling for PHP code review
 
 Summer House is provided with the most useful set of tooling for PHP code review, you can see all the available resources in main `composer.json` file, within the block `require-dev`: 
 
@@ -39,11 +39,11 @@ Summer House is provided with the most useful set of tooling for PHP code review
     }
 ```
 
-* (phpcodesniffer-composer-installer)[https://github.com/PHPCSStandards/composer-installer]: Allows for easy installation of coding standards.
-* (coder)[https://github.com/pfrenssen/coder]: A library for automated Drupal code reviews and coding standard fixes.
-* (phpqa)[https://github.com/EdgedesignCZ/phpqa]: Set of tools for analyzing PHP code.
-* (grumphp)[https://github.com/phpro/grumphp]: Run PHP testing from Git commits.
-* (phpstan)[https://github.com/phpstan/phpstan]: A static analysis tool for PHP.
-* (phpcpd)[https://github.com/sebastianbergmann/phpcpd/blob/main/phpcpd]: Copy/Paste Detector (CPD) for PHP code.
-* (coding-standard)[https://github.com/slevomat/coding-standard]: Provides Sniffs for PHP revisions.
-* (php_codesniffer)[https://github.com/squizlabs/PHP_CodeSniffer]: Provides `phpcs` for coding standards review and `phpcbf` for correct coding standards violations.
+* [phpcodesniffer-composer-installer](https://github.com/PHPCSStandards/composer-installer): Allows for easy installation of coding standards.
+* [coder](https://github.com/pfrenssen/coder): A library for automated Drupal code reviews and coding standard fixes.
+* [phpqa](https://github.com/EdgedesignCZ/phpqa): Set of tools for analyzing PHP code.
+* [grumphp](https://github.com/phpro/grumphp): Run PHP testing from Git commits.
+* [phpstan](https://github.com/phpstan/phpstan): A static analysis tool for PHP.
+* [phpcpd](https://github.com/sebastianbergmann/phpcpd/blob/main/phpcpd): Copy/Paste Detector (CPD) for PHP code.
+* [coding-standard](https://github.com/slevomat/coding-standard): Provides Sniffs for PHP revisions.
+* [php_codesniffer](https://github.com/squizlabs/PHP_CodeSniffer): Provides `phpcs` for coding standards review and `phpcbf` for correct coding standards violations.
