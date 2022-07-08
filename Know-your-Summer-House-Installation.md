@@ -47,3 +47,12 @@ Summer House is provided with the most useful set of tooling for PHP code review
 * [phpcpd](https://github.com/sebastianbergmann/phpcpd/blob/main/phpcpd): Copy/Paste Detector (CPD) for PHP code.
 * [coding-standard](https://github.com/slevomat/coding-standard): Provides Sniffs for PHP revisions.
 * [php_codesniffer](https://github.com/squizlabs/PHP_CodeSniffer): Provides `phpcs` for coding standards review and `phpcbf` for correct coding standards violations.
+
+This set of tools is working in two scenarios: 
+* Just after git commits in a local environment, based in a specific GrumPHP configuration through a `grumphp.yml` file in root folder.
+* Just after Pull Requesting in Github repository, based in custom configurations for Github Actions through `ci.yml` file in `.github/workflows` folder.
+
+You can change, delete or adapt these files to your needs, just by editing them from your IDE/editor: 
+
+![summerhouse_php_code_review_tooling](https://user-images.githubusercontent.com/21089086/177993093-f953fbcc-2f7c-4951-9416-66ce33e3c93d.png)
+
