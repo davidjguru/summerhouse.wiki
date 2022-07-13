@@ -1,5 +1,4 @@
-Some common problems have been identified. Check this section for quick interventions.
-For more extended information on known bugs and their solutions, [visit the related wiki section](https://github.com/davidjguru/summerhouse/wiki/Troubleshooting).
+Some common problems have been identified. For extended information on known bugs and their solutions, please check this section for quick interventions.
 
 ### Free some common ports
 
