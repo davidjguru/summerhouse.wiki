@@ -11,7 +11,7 @@ Entities exist of type <em class="placeholder">Shortcut link</em> and <em class=
 
 DDEV operates with ports used by other resources, such as 80 or 443. Check that they are not in use (you do not have Apache running on your system).  
 
-#### Error messages accessing external resources
+### Error messages accessing external resources
 
 Summer House obtains a lot of resources through the Internet in order to get its own download, installation, configuration and other resources. From the first `git clone` command to the latest `composer install` execution, you will get a lot of stuff from external sources. For instance, the Portainer container is built from a docker-compose.yml file retrieved from an external repository in Github, by doing:  
 ```
