@@ -28,3 +28,20 @@ Task failed: Exec command '([ -d ./mkdocs/docs ] && cd ./mkdocs/docs && git pull
 (We're building up the mkdocs container from a git clone of the repository wiki).
 
 This is the key: `Could not resolve host: github.com`, As Summer House makes intensive use of Internet connections, you need to check in these cases your assigned DNS servers (or those of your ISP), to ensure that they are functioning normally. These are not problems specific to Summer House, but they are problems with your Internet connectivity.
+
+### Some errors from commands in macOS 
+
+When you're installing Summer House in macOS, some people have reported errors in prompt from some commands execution. Specifically, errors derived from some commands used in the installation process not available in macOS, for instance: 
+
+```
+bash: xdg-open: command not found
+Task failed: Exec command 'xdg-open "$(ddev drush uli admin)"' on the host: exit status 127
+A task failure does not mean that ddev failed, but your hook configuration has a command that failed.
+```
+At the end of the installation process when we're launching the sites in browser using command `xdg-open`. As far as I can remember (I think, I guess) the equivalent command in macOS would be just `open`, so you can try to change this command in `.ddev/config.yaml', lines [34](https://github.com/davidjguru/summerhouse/blob/9cc927ee0cacd03ec174c4cfbfe8756544014808/.ddev/config.yaml#L34) to [38](https://github.com/davidjguru/summerhouse/blob/9cc927ee0cacd03ec174c4cfbfe8756544014808/.ddev/config.yaml#L38). Then re-run Summer House and see if it works.  
+
+And: 
+```
+Task failed: Exec command 'sed -i '12s/restart: "no"/restart: "on-failure"/' ./.ddev/docker-compose.portainer.yaml' on the host: exit status 1
+```
+...When we're altering the restarting policies for the Portainer Container by using the `sed` command. 
