@@ -46,7 +46,7 @@ $ ddev exec -s frontend_react yarn version
 ```
 $ ddev exec -s frontend_react npm install @material-ui/icons
 $ ddev exec -s frontend_react yarn add @mui/material @mui/icons-material @material-ui/core
-
+$ ddev exec -s frontend_react yarn add axios
 $ ddev exec -s frontend_react yarn remove react-native
 ```
 
