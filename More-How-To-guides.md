@@ -14,14 +14,13 @@ Here you can find some How-to's.
 
 **Firstly, we have a graphic interface for users**, if you prefer a "visual" way to admin connections to the containers. You can use Portainer, fully deployed in Summer House. Enter the website in: 
 ```
-http://summerhouse.ddev.site:9001
-https://summerhouse.ddev.site:8001
+http://summerhouse.ddev.site:9100
 ```
 And try to connect to containers: 
 
 ![Selection_452](https://user-images.githubusercontent.com/21089086/172919820-cf721edb-5d12-4cf7-90b3-b4742de60dee.png)
 
-**Then you can connect to containerse using the console** way too: 
+**Then you can connect to containers using the console** way too: 
 
 * Connecting to the `frontend_react` container by prompt: The `frontend_react` container is based in Alpine Linux so is using `/bin/sh` instead of `bin/bash`: 
 
